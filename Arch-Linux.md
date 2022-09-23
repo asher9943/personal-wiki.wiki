@@ -24,5 +24,8 @@ Sometimes we have to take a break from customizing linux and actually do some wo
 # Development
 There are official packages that provides the open and closed source versions of Visual Studio Code. The open source one does not have all the extensions of VSCode, but it has many of them. Or you could be like me from a few years back and refuse to use anything but Vim. Glad I outgrew that phase. I also highly suggest installing Docker. It will save you from bloating your shiny Arch installation with random packages for personal projects that never get finished and becoming the very thing you swore to destroy.
 
+# Messaging
+Sometimes I like talking to people. Sometimes. Discord has an official Arch package. Slack has a beta package in the AUR, but it works well for me.
+
 # Random utilities
 It's funny the things you miss when you don't have them. Like screenshots. Flameshot will help you out there.
