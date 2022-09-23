@@ -6,6 +6,7 @@ The installation of Arch is a bit complicated, but if you've never done that sor
 
 # Desktop
 Installation is finished. But what's this? I only have a shell! Yeah, welcome to Arch. You want a desktop? Go install it. I like Budgie personally, but that may change in the future. The awesome thing about Arch is you can try them all and pick your favorite. I would suggest some xorg based thing since I'm not sure how far along Weyland is yet. Display manager isn't hugely important, since you won't look at it that much. IIRC I went for lightDM since I like to keep things minimalist. Theme wise Orchis for the colors and Tela for the icons are my favorites. But again, go with whatever you like. 
+
 On a laptop, I had an issue with the screen shutting off and not waking unless I put the machine to sleep by closing the lid and repoening it. A fix seems difficult, since this is very dependent on the machine. Instead, I just disabled the screen shutoff unless the machine actually suspends.
 
 # Packages and the AUR
