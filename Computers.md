@@ -1,0 +1,1 @@
+Top level for all things computer-related. This is more operating system and software configuration. Embedded stuff and certain applications (e.x. 3D printing) kept separate.
